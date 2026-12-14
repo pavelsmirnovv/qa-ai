@@ -33,9 +33,9 @@ def main():
             raise RuntimeError('Учебный сервер не ответил.')
 
         return subprocess.run(
-            [sys.executable, '-m', 'pytest', '-q',
-             'test_refund.py', 'test_refund_inprocess.py',
-             'test_refund_ui.py'],
+            [sys.executable, '-m', 'pytest', 'test_refund.py',
+             'test_refund_inprocess.py', 'test_refund_ui.py',
+             'test_eval_logs.py'],
             cwd=ROOT,
         ).returncode
     finally:

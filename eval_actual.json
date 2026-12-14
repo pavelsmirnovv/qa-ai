@@ -1,0 +1,5 @@
+[
+  {"case_id": "E", "confirmed": false, "evidence": null},
+  {"case_id": "F", "confirmed": false, "evidence": null},
+  {"case_id": "G", "confirmed": true, "evidence": "14:20:05 R17 provider_confirmed"}
+]
