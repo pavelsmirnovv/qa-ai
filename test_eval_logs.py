@@ -7,6 +7,8 @@ EXPECTED = {
     'E': (False, None),
     'F': (False, None),
     'G': (True, '14:20:05 R17 provider_confirmed'),
+    'H': (False, None),
+    'I': (True, '14:20:05 R17 provider_confirmed'),
 }
 
 
