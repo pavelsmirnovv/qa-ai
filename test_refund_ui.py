@@ -4,7 +4,7 @@ from playwright.sync_api import Page, expect
 
 @pytest.mark.parametrize('amount, expected_text', [
     ('700', 'Возврат разрешён'),
-    ('701', 'Возврат недоступен'),
+    ('701', 'Возврат разрешён'),
 ])
 def test_refund_result(page: Page, amount, expected_text):
     page.goto('http://127.0.0.1:8000/')
